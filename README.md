@@ -2,7 +2,8 @@
 # Awlawiya — Ticket Priority Service
 
 A lightweight FastAPI service that predicts support ticket priority (`normal` or `high`) using a versioned linear model (`synthetic-lr-v1`), developed as part of the **Software Engineering Practices for AI Systems** workshop.
-Training program refernce: https://github.com/SDAIAAcademy
+
+Training-program refernce: https://github.com/SDAIAAcademy
 
 ## Overview
 The service separates HTTP contract validation, domain scoring logic, model loading, and environment-based configuration:
