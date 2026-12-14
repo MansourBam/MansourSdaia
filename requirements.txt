@@ -1,5 +1,5 @@
-# project-file
-write('requirements.txt', r'''annotated-doc==0.0.4
+cat <<'EOF' > requirements.txt
+annotated-doc==0.0.4
 annotated-types==0.8.0
 anyio==4.14.2
 click==8.4.2
@@ -12,4 +12,4 @@ starlette==1.6.0
 typing-extensions==4.16.0
 typing-inspection==0.4.3
 uvicorn==0.52.1
-''')
+EOF

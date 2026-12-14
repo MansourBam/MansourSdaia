@@ -1,5 +1,4 @@
-# project-file
-write('model/priority.json', r'''{
+{
   "version": "synthetic-lr-v1",
   "features": [
     "hours_open",
@@ -18,4 +17,3 @@ write('model/priority.json', r'''{
     "kind": "synthetic teaching data"
   }
 }
-''')
