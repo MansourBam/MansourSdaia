@@ -1,5 +1,4 @@
-# project-file
-write('compose.yaml', r'''services:
+services:
   api:
     image: awlawiya:workshop
     build: .
@@ -19,4 +18,3 @@ write('compose.yaml', r'''services:
     depends_on:
       api:
         condition: service_healthy
-''')
