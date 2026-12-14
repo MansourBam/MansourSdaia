@@ -1,0 +1,9 @@
+# project-file
+write('.dockerignore', r'''__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.venv/
+tests/
+''')
